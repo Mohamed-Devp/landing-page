@@ -7,6 +7,108 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div class="hero-container">
+        <header>
+            <a class="logo" href="/">Logo</a>
+            <div class="nav-container">
+                <span class="close-btn">
+                    <i class="fa-solid fa-xmark"></i>
+                </span>
+                <nav>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Community</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <span class="open-btn">
+                <i class="fa-solid fa-bars"></i>
+            </span>
+        </header>
+        <section class="hero">
+            <picture class="hero-image">
+                <source
+                    srcset="images/placeholder-700x400.png"
+                    media="(min-width: 48rem)"
+                />
+                <img src="images/placeholder-500x400.png" alt="">
+            </picture>
+            <div class="hero-content">
+                <h1>This website is awesome</h1>
+                <p>
+                    This website has some subtext that goes here under
+                    the main title. It's a smaller font and the color
+                    is lower contrast.
+                </p>
+                <button class="signup-btn">Sign up</button>
+            </div>
+        </section>
+    </div>
+    <main>
+        <section class="info">
+            <h2>Some random information</h2>
+            <ul class="info-cards">
+                <li class="info-card">
+                    <img src="images/placeholder-200x200.png" alt="">
+                    <p>
+                        This is some subtext under an illustration
+                        or image.
+                    </p>
+                </li>
+                <li class="info-card">
+                    <img src="images/placeholder-200x200.png" alt="">
+                    <p>
+                        This is some subtext under an illustration
+                        or image.
+                    </p>
+                </li>
+                <li class="info-card">
+                    <img src="images/placeholder-200x200.png" alt="">
+                    <p>
+                        This is some subtext under an illustration
+                        or image.
+                    </p>
+                </li>
+                <li class="info-card">
+                    <img src="images/placeholder-200x200.png" alt="">
+                    <p>
+                        This is some subtext under an illustration
+                        or image.
+                    </p>
+                </li>
+            </ul>
+        </section>
+        <section class="testimonial">
+            <h2 class="sr-only">Testimonial</h2>
+            <blockquote class="testimonial-content">
+                <p>
+                    This is an inspiring quote, or a testimonial from a
+                    customer. Maybe it's just filling up space, or maybe
+                    people will actually read it. Who knows? All I know
+                    is that it looks nice.
+                </p>
+            </blockquote>
+            <p class="testimonial-citation">
+                <cite>- Thor, God of Thunder</cite>
+            </p>
+        </section>
+        <section class="registration">
+            <div class="registration-container">
+                <div class="registration-content">
+                    <h2>Call to action! It's time!</h2>
+                    <p>
+                        Sign up for out product by clicking that button
+                        right over there!
+                    </p>
+                </div>
+                <button class="signup-btn">Sign up</button>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Copyright © The Odin Project 2021</p>
+    </footer>
     <script src="script.js"></script>
     <script src="https://kit.fontawesome.com/4f8ccc22f0.js" crossorigin="anonymous"></script>
 </body>
