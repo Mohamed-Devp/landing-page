@@ -35,6 +35,10 @@ img {
     max-width: 100%;
 }
 
+button {
+    cursor: pointer;
+}
+
 ul {
     list-style-type: none;
 }
@@ -91,14 +95,15 @@ ul {
 
 .nav-container::before {
     content: "";
+    display: none;
     position: fixed;
     inset: 0 75% 0 0;
-    opacity: 0;
+    opacity: 0.5;
     background-color: #000;
 }
 
 .nav-container.is-opened::before {
-    opacity: 0.5;
+    display: block;
 }
 
 .nav-container a {
@@ -138,7 +143,17 @@ ul {
     display: flex;
     flex-direction: column;
     gap: 2rem;
-    padding: 2rem 0;
+    padding: 3rem 0;
+}
+
+.hero-image img {
+    width: 100%;
+    max-height: 25rem;
+    object-fit: cover;
+}
+
+.hero-content {
+    max-width: 28rem;
 }
 
 .hero-content h1 {
@@ -246,4 +261,129 @@ ul {
     text-align: center;
     color: #e5e7eb;
     background-color: #1f2937;
+}
+
+/* || MEDIA QUERIES */
+
+@media screen and (min-width: 32rem) {
+    .hero-container {
+        padding: 0 4rem;
+    }
+}
+
+@media screen and (min-width: 48rem) {
+    h1 {
+        font-size: 3rem;
+    }
+
+    h2 {
+        font-size: 2.25rem;
+    }
+
+    .hero-container {
+        padding: 0 6rem;
+    }
+
+    .nav-container {
+        position: unset;
+        padding: 0;
+        background-color: unset;
+    }
+
+    .nav-container.is-opened::before {
+        display: none;
+    }
+
+    .nav-container ul {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    .nav-container a {
+        padding: 0;
+        color: #e5e7eb;
+    }
+
+    .open-btn,
+    .close-btn {
+        display: none;
+    }
+
+    .info {
+        padding-bottom: 6rem;
+    }
+
+    .info-cards {
+        margin-top: 3rem;
+    }
+
+    .registration-container {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 1rem;
+    }
+}
+
+@media screen and (min-width: 64rem) {
+    .hero-container {
+        padding: 0 2rem;
+    }
+
+    .hero {
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        padding: 8rem 0;
+    }
+
+    .hero-content {
+        order: -1;
+    }
+
+    .testimonial {
+        padding: 4rem 8rem;
+    }
+
+    .testimonial-content {
+        font-size: 2.25rem;
+    }
+
+    .registration {
+        padding: 4rem 8rem;
+    }
+
+    .registration-container {
+        padding: 2rem 4rem;
+    }
+}
+
+@media screen and (min-width: 80rem) {
+    .hero-container {
+        padding: 0 6rem;
+    }
+
+    .hero {
+        gap: 4rem;
+    }
+
+    .info {
+        padding: 3rem 3rem 8rem 3rem;
+    }
+
+    .info-cards {
+        gap: 3rem;
+    }
+
+    .testimonial {
+        padding: 6rem 12rem;
+    }
+
+    .registration {
+        padding: 6rem 12rem;
+    }
+
+    .registration-container {
+        padding: 3rem 6rem;
+    }
 }
